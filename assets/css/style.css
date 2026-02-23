@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    height: 100vh;
+    font-family: 'Roboto';
+    display: grid;
+    grid-template-areas: 
+    'nav nav'
+    'aside section'
+    'footer footer'
+    ;
+    background-color: rgb(185, 185, 185);
+}
+
+nav{
+    grid-area: nav;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(121, 153, 241);;
+}
+
+aside{
+    grid-area: aside;
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    margin: 25px;
+}
+
+section{
+    grid-area: section;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.grid{
+    margin: 0.5rem;
+}
+
+.product{
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.product img{
+    width: 60%;
+    height: 60%;
+}
+
+.product p{
+    padding-bottom: 15px;
+    font-weight: 400;
+}
+
+button{
+    border: none;
+    font-size: 18px;
+    color: #fff;
+    padding: 15px;
+    background-color: rgb(121, 153, 241);
+    width: 100%;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+footer{
+    background-color: rgb(121, 153, 241);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-area: footer;
+}
